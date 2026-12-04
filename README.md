@@ -1,5 +1,17 @@
 # Neuron Studio
 
+<p align="center">
+  <a href="https://github.com/dandyArise/neuron-studio-ide/stargazers"><img src="https://img.shields.io/github/stars/dandyArise/neuron-studio-ide?style=flat-square" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/github/languages/top/dandyArise/neuron-studio-ide?style=flat-square" alt="Primary language">
+  <img src="https://img.shields.io/github/last-commit/dandyArise/neuron-studio-ide?style=flat-square" alt="Last commit">
+</p>
+
+<p align="center">
+  <a href="#premier-lancement">Premier lancement</a> ·
+  <a href="#assistant-de-code">Assistant de code</a> ·
+  <a href="#prérequis-windows">Prérequis Windows</a>
+</p>
+
 **Français** · [English](README.en.md)
 
 Mini-IDE Python pour Windows. Le panneau de gauche affiche le rendu du programme et sa console. Monaco permet d’éditer le script à droite. Le code de l’éditeur est celui qui sera exécuté, y compris les modifications en mémoire.
